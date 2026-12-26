@@ -175,6 +175,8 @@ Rename, merge or remove them. Three categories are a good start.
 
 **Projects overlap, and the rules handle it.** Every project has one home category, which sets its deadline and its meaning of done. Another category can lend its rules to one part. A research project that needs an app follows the software rules for the app only. For privacy and safety, the stricter rule always wins.
 
+**A rulebook follows the order of the constitution.** Each procedure starts with a flowchart that reads in one direction, then lists the steps.
+
 ## 9. Files
 
 ```
@@ -195,6 +197,7 @@ second-brain/
 - **`me.md`** holds what is true in every project: background, what the owner knows, how they work, and their limits. What is true in one project only goes in that project's `state.md`.
 - **`state.md`** opens with a short *Now* block: status, next deadline, next step, open decisions. An agent that reads only this block can continue the work.
 - **A project folder is made only after the owner decides to start it.**
+- **Code has one original,** kept in version control such as GitHub. A program in use is an installed copy. Nobody edits it directly, and the notes say which version is installed.
 
 ## 10. Tools
 
@@ -221,6 +224,7 @@ second-brain/
 4. A new rule runs on one project before it applies to all.
 5. A rule that is repeatedly skipped is shortened or removed.
 6. A new project, plan or date is not a change to the constitution.
+7. An approved change reaches every file that repeats or points to the rule, in the same session.
 
 ## 13. Start here
 
