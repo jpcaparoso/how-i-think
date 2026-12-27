@@ -19,15 +19,16 @@ It is one Markdown file, [`how-i-think.md`](how-i-think.md). There is nothing to
 
 - **Roles:** either of you can do the work, but only you decide, and the maker never checks alone.
 - **Permissions:** what the agent does alone, what it asks first, and what it never does.
-- **Ten rules** that hold in every project.
+- **Twelve rules** that hold in every project.
+- **One spec** with eight questions, answered before any work starts.
 - **Six steps** from an idea to a finished project, with three approval gates.
-- **Categories** with their own rulebooks, and a rule for projects that overlap.
+- **Three levels:** constitution, category and project. Each rule is written once, at the highest level where it is true.
 - **Labels** that stop an AI from turning its suggestions into your decisions.
-- **Amendments:** how the rules change without growing forever.
+- **The full pass:** how one change reaches every file at once, so that the rules never contradict each other.
 
 ## Where it comes from
 
-It started as the private rulebook of one person's second brain and was rewritten for general use. It builds on [Andrej Karpathy's LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), which describes how an AI can keep your knowledge in order. This file covers the other half: how the two of you work and decide. All sources are in the [credits](how-i-think.md#14-credits).
+It started as the private rulebook of one person's second brain and was rewritten for general use. It builds on [Andrej Karpathy's LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), which describes how an AI can keep your knowledge in order. This file covers the other half: how the two of you work and decide. All sources are in the [credits](how-i-think.md#11-credits).
 
 ## Contributing
 
