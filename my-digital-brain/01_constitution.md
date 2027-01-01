@@ -1,6 +1,6 @@
 # constitution.md: My Digital Brain
 
-**Version 4.0**. The purpose, structure and core rules of every project. “I” is the owner. “Agents” are the AI agents that work for me, such as Claude and Gemini.
+**Version 4.1**. The purpose, structure and core rules of every project. “I” is the owner. “Agents” are the AI agents that work for me, such as Claude and Gemini.
 
 How the work is done is in `02_workflow.md`. Where everything is, is in `projects_registry.md`. The structure follows two public examples: [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) for the memory, and [icm-architect](https://github.com/RinDig/icm-architect) for the folders. My own experience decides, and the examples are the check.
 
@@ -30,7 +30,7 @@ flowchart TB
   A --- H
   subgraph H["My Digital Brain"]
     direction LR
-    I["<b>1 Instructions</b><br/>01_constitution.md<br/>02_workflow.md<br/>03_me.md<br/>category rulebooks"] ~~~ M["<b>2 Memory</b><br/>projects_registry.md<br/>of each project:<br/>state file with its spec,<br/>log, discussions"] ~~~ T["<b>3 Agents and tools</b><br/>04_tools.md<br/>.agents, .claude<br/>CLAUDE.md, GEMINI.md"]
+    I["<b>1 Instructions</b><br/>01_constitution.md<br/>02_workflow.md<br/>03_me.md<br/>category rulebooks"] ~~~ M["<b>2 Memory</b><br/>projects_registry.md<br/>of each project:<br/>state file with its spec,<br/>log, discussions"] ~~~ T["<b>3 Agents and tools</b><br/>04_tools.md<br/>.agents, .claude<br/>CLAUDE.md, GEMINI.md, AGENTS.md"]
   end
 ```
 

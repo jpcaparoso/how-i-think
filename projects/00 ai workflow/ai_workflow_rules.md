@@ -37,7 +37,7 @@ An agent keeps nothing from its context window when a session ends. The state fi
 | `/start-session` | Start of work | Status, deadlines, open items and the current step of one project | Nothing |
 | `/end-session` | End of a long session. A short piece of work ends with the short handoff in `my-digital-brain/02_workflow.md`, section 3.1 | What changed, what was decided and the proof | State file and log, as the handoff to the next session |
 | `/weekly-review` | Once a week | Every project and passed deadlines | Registry and state files |
-| `/monthly-health-check` | Once a month | Errors in the notes, skipped rules and unused tools | A report with proposals. It changes no other file |
+| `/monthly-health-check` | Once a month | Errors in the notes, skipped rules and unused tools | A report with proposals, and one line in the log. It changes nothing else |
 
 ## 4. Rules for improvements
 
@@ -102,7 +102,7 @@ An agent keeps nothing from its context window when a session ends. The state fi
 | Eval | Repeated test | The same test run again to compare versions of a skill or an agent |
 | Sandbox | A copy | A safe place where mistakes cannot damage the original |
 | Rollback | Way back | Returning to the last version that worked |
-| Audit log | Log, `changes.log` | A record of what was changed and when |
+| Audit log | Log | A record of what was changed and when |
 
 ## 7. Sources
 
