@@ -1,6 +1,6 @@
 # skill_rules.md: rules shared by all skills
 
-**Version 3.0**. A skill is a saved instruction for a repeated job. This file holds the rules that two or more skills need. “I” is the owner.
+**Version 3.1**. A skill is a saved instruction for a repeated job. This file holds the rules that two or more skills need. “I” is the owner.
 
 A change that applies to every skill is made here once. Each skill keeps only its own steps, in `.agents/skills/<skill>/SKILL.md`. It reads this file first, then `projects_registry.md` and `my-digital-brain/02_workflow.md`, section 4.
 
@@ -11,7 +11,8 @@ A change that applies to every skill is made here once. Each skill keeps only it
    - `Adds:` rules that only this skill needs.
    - `Overrides:` the section here, and what the skill does instead.
 3. **A conflict that is not listed is probably an old leftover.** The agent follows the skill for this run and reports it.
-4. **A rule that only one skill needs stays in that skill.** A long guide for one skill, such as a slide style, is its own file in the folder of that skill.
+4. **Each skill has a `## Sample prompt`,** so that it can be used at once.
+5. **A rule that only one skill needs stays in that skill.** A long guide for one skill, such as a slide style, is its own file in the folder of that skill.
 
 ## 2. When a skill starts
 
@@ -28,7 +29,7 @@ A change that applies to every skill is made here once. Each skill keeps only it
 ## 4. Editing
 
 1. A file is read again right before it is edited, and never rebuilt from an earlier read.
-2. Files are never deleted. Old versions go to `_old/`.
+2. Files are never deleted without my approval. Old versions go to `_old/`.
 3. If the folder cannot be reached, the agent stops and says so.
 
 ## 5. Writing and reporting
@@ -56,6 +57,8 @@ description: "<what it does>. <when it starts: by itself, or after my yes>"
 # <Skill>
 
 Goal: <the result, in one sentence>
+
+## Sample prompt
 
 ## Rules
 - Adds:

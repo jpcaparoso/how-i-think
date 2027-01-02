@@ -15,23 +15,44 @@ There is nothing to install. It works with Claude Code, Gemini, and any other ag
 | [`my-digital-brain/03_me.md`](my-digital-brain/03_me.md) | Who you are and how to work with you. A form to fill in, and private |
 | [`my-digital-brain/04_tools.md`](my-digital-brain/04_tools.md) | Agents, tools and permissions |
 | [`projects_registry.md`](projects_registry.md) | The map: where everything is, with one row for each project |
-| [`.agents/skills/skill_rules.md`](.agents/skills/skill_rules.md) | Rules that all skills (saved instructions for a repeated job) share |
+| [`.agents/skills/`](.agents/skills/) | Five skills (saved instructions for a repeated job), and [`skill_rules.md`](.agents/skills/skill_rules.md) with the rules that they share |
+| [`.claude/skills/`](.claude/skills/) | Pointers to the same skills, because Claude Code looks there |
 | [`projects/00 ai workflow/ai_workflow_rules.md`](projects/00%20ai%20workflow/ai_workflow_rules.md) | One finished category rulebook as an example, with a glossary and the sources |
-| [`CLAUDE.md`](CLAUDE.md), [`GEMINI.md`](GEMINI.md) | Only point to the files above, so that each agent finds them |
+| [`aiwf_state.md`](projects/00%20ai%20workflow/aiwf_state.md), [`aiwf_log.md`](projects/00%20ai%20workflow/aiwf_log.md) | A sample project, filled in: what is true now, and what happened |
+| [`SETUP.md`](SETUP.md) | The steps that turn these files into yours. Your agent follows them |
+| [`CLAUDE.md`](CLAUDE.md), [`GEMINI.md`](GEMINI.md), [`AGENTS.md`](AGENTS.md) | Only point to the files above, so that each agent finds them |
 
 In all files, **“I” is you**, the owner. “Agents” are the AI agents that work for you.
 
 ## Quick start
 
-1. Download this repo as a ZIP and open the folder with your AI agent. Keep your own version private, because `03_me.md` and the registry will describe your life.
-2. Paste this:
+**You need** an AI agent that can read and write files in a folder, such as Claude Code, Gemini CLI or Codex, and 30 to 60 minutes.
 
-   > Read `my-digital-brain/01_constitution.md` and `projects_registry.md`. Interview me, one question at a time, about my purpose, my current projects, how I like to work, and what you must never do. Then propose my own version of `03_me.md`, the registry and the purpose in the constitution. Mark everything that I did not say myself as PROPOSED. Change no file until I approve.
+1. **Get the files.** On GitHub, choose **Code**, then **Download ZIP**, and unpack it. Keep your version private, because `03_me.md` and the registry will describe your life. A fork of a public repo is public, so use the ZIP or a new private repo.
+2. **Open the folder** with your agent. The top folder is the one with this README.
+3. **Paste this:**
 
-3. Correct what it proposes. Your version is the one that counts.
-4. Start with one or two categories. Remove every rule that does not help you.
+   > Set up My Digital Brain for me. First read `SETUP.md`, `my-digital-brain/01_constitution.md` and `projects_registry.md`. Then follow `SETUP.md` step by step. Interview me, one question at a time, about who I am, my purpose, my current projects, how I like to work, and what you must never do. Propose my own version of `03_me.md`, the purpose and categories in the constitution, the permissions, the registry, and the state file and log of my first project. Replace every example and every sample. Mark everything that I did not say myself as PROPOSED. Change no file until I approve its text. At the end, give me a question that tests in a new session whether it works.
 
-For an agent that reads `AGENTS.md`, such as Codex, save a copy of `GEMINI.md` under that name.
+4. **Correct what it proposes.** Your version is the one that counts. You can stop after any step and go on later with: “Go on with `SETUP.md`. Check first what is done already.”
+
+## Every day
+
+| When | In Claude Code | In any other agent |
+| --- | --- | --- |
+| You start to work | `/start-session` | “Follow `.agents/skills/start-session/SKILL.md` for my course paper” |
+| You stop | `/end-session` | The same with `end-session` |
+| You have a new project | `/project-scaffold` | The same with `project-scaffold` |
+| Once a week | `/weekly-review` | The same with `weekly-review` |
+| Once a month | `/monthly-health-check` | The same with `monthly-health-check` |
+
+Start with one or two categories and the first two skills. Remove every rule that does not help you.
+
+**If something does not work**
+
+- **The agent knows nothing about you:** it was opened in another folder. Open the top folder, or say: “Read `CLAUDE.md` and follow it.”
+- **Claude Code does not show the skills:** check that the folder `.claude` is there, because some computers hide names that start with a dot. Then start Claude Code again.
+- **It forgets what you decided:** the decision was only in the chat. End the session with `/end-session`.
 
 ## What is different here
 

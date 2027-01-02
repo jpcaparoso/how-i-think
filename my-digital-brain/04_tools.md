@@ -1,10 +1,10 @@
 # tools.md: agents, tools and permissions
 
-**Version 3.0**. “I” is the owner. Everything that works in My Digital Brain, and what it may do. A tool that is not in this list is not used, and the list changes in the same session as the tool. Passwords and keys never enter this file. The rows marked *example* are to be replaced.
+**Version 3.1**. “I” is the owner. Everything that works in My Digital Brain, and what it may do. A tool that is not in this list is not used, and the list changes in the same session as the tool. Passwords and keys never enter this file. The rows marked *example* are to be replaced.
 
 ## 1. Agents
 
-Every agent works as a peer under me. `CLAUDE.md` and `GEMINI.md` only point to the files, so a note for one agent is written here.
+Every agent works as a peer under me. `CLAUDE.md`, `GEMINI.md` and `AGENTS.md` only point to the files, so a note for one agent is written here.
 
 **Table T-1.** Agents
 
@@ -13,6 +13,8 @@ Every agent works as a peer under me. `CLAUDE.md` and `GEMINI.md` only point to 
 | *Example:* Claude Code | md files, code, skills, reviews | |
 | *Example:* Gemini | md files, second research and reviews | |
 | *Example:* a chat app without access to the folder | Ideas, drafts, second opinions | It never gets private material |
+
+**An agent’s own memory** is usually a folder on one computer or an account that no other agent can read. Lasting facts go into these files: about me into `03_me.md`, about a project into its state file.
 
 ## 2. Permissions
 
@@ -37,7 +39,7 @@ The originals are in `.agents/skills/<skill>/SKILL.md`, and their shared rules i
 
 **A skill can start from its slash command or from what I ask for.** An agent starts a skill by itself only if it reads or drafts. A skill that changes many files is offered in one line and starts after my yes.
 
-These skills are not part of this repo. They are the ones that proved useful, and a good order to build your own:
+These five come with the files. Start with the first two, and add the others when you need them:
 
 | Skill | Job | Starts |
 | --- | --- | --- |
@@ -46,6 +48,8 @@ These skills are not part of this repo. They are the ones that proved useful, an
 | `/project-scaffold` | Ask the questions, then set up a new project | Asks me first |
 | `/weekly-review` | Review every project | On its schedule, or asks me first |
 | `/monthly-health-check` | Check the notes for errors. It only reports | On its schedule, or asks me first |
+
+An agent without slash commands gets the same in words: “Follow `.agents/skills/start-session/SKILL.md` for my course paper.”
 
 ## 4. Helpers (subagents)
 

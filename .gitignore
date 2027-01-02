@@ -1,0 +1,9 @@
+# Files of the computer
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Passwords and keys never belong here
+.env
+*.key
+*.pem
