@@ -1,6 +1,6 @@
 # workflow.md: how the work is done
 
-**Version 2.0**. For every project and every category. “I” is the owner. The core rules are in `01_constitution.md`.
+**Version 2.1**. For every project and every category. “I” is the owner. The core rules are in `01_constitution.md`.
 
 ## 1. Starting a project
 
@@ -85,7 +85,7 @@ Each Friday all projects are reviewed, and once a month the notes are checked fo
 
 ## 4. How md files are edited
 
-1. **The md file is the original.** I do not have to edit it: I comment in a chat, or in a copy that is easy to read, such as a Word file made from the md files. The approved change goes to the md file first. Then the copy is made again, but never while it holds comments that were not handled.
+1. **The md file is the original.** I do not have to edit it: I comment in a chat, or in a copy that is easy to read, such as a Word file made from the md files. The approved change goes to the md file first. Then the copy is made again in the same session, without being asked, but never while it holds comments that were not handled.
 2. **One editor per file.** Each agent and each app is a separate editor. Read the file again right before editing, and merge onto a newer copy, never over it.
 3. **Header.** Rule files show `**Version X.Y**, YYYY-MM-DD (Last updated: YYYY-MM-DD HH:MM)`. Project files show `Last updated: YYYY-MM-DD HH:MM | Status: vX.Y (what changed)`, with only the last change. The time comes from the clock.
 4. **Log entry:** `## [YYYY-MM-DD HH:MM] <session/ingest/file/lint/decision/weekly> | <title>`. Old entries are never rewritten.
